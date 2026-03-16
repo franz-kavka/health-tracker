@@ -1,0 +1,71 @@
+{
+  "phases": {
+    "1": {
+      "name": "種まき",
+      "duration_weeks": 2,
+      "description": "習慣回路の形成が目的。強度は関係ない。",
+      "menus": {
+        "default": [
+          { "name": "ダンベルカール", "sets": 1, "reps": 5, "weight_kg": 7, "notes": "左右各" }
+        ]
+      },
+      "minimum": [
+        { "name": "ダンベルカール", "sets": 1, "reps": 5, "weight_kg": 5, "notes": "左右各" }
+      ]
+    },
+    "2": {
+      "name": "発芽",
+      "duration_weeks": 2,
+      "description": "腹筋ローラーを導入。フォームを覚えることが目的。",
+      "menus": {
+        "default": [
+          { "name": "ダンベルカール", "sets": 2, "reps": 8, "weight_kg": 10, "notes": "左右各" },
+          { "name": "腹筋ローラー（膝コロ）", "sets": 1, "reps": 3, "weight_kg": null, "notes": "浅め" }
+        ]
+      },
+      "minimum": [
+        { "name": "ダンベルカール", "sets": 1, "reps": 5, "weight_kg": 7, "notes": "左右各" }
+      ]
+    },
+    "3": {
+      "name": "成長",
+      "duration_weeks": 8,
+      "description": "A/B分割でローテーション。10-15分。",
+      "menus": {
+        "A": [
+          { "name": "ダンベルプレス", "sets": 3, "reps": 10, "weight_kg": 14, "notes": "床で" },
+          { "name": "ダンベルロウ", "sets": 3, "reps": 10, "weight_kg": 14, "notes": null },
+          { "name": "ダンベルショルダープレス", "sets": 2, "reps": 10, "weight_kg": 10, "notes": null }
+        ],
+        "B": [
+          { "name": "腹筋ローラー（膝コロ）", "sets": 3, "reps": 8, "weight_kg": null, "notes": null },
+          { "name": "ダンベルスクワット", "sets": 3, "reps": 12, "weight_kg": 18, "notes": null },
+          { "name": "ダンベルルーマニアンDL", "sets": 2, "reps": 10, "weight_kg": 16, "notes": null }
+        ]
+      },
+      "minimum": [
+        { "name": "ダンベルカール", "sets": 1, "reps": 5, "weight_kg": 7, "notes": "左右各" }
+      ]
+    },
+    "4": {
+      "name": "定着",
+      "duration_weeks": null,
+      "description": "Phase 3ベースで重量を漸進的に増やす。",
+      "menus": {
+        "A": [
+          { "name": "ダンベルプレス", "sets": 3, "reps": 10, "weight_kg": 18, "notes": "床で" },
+          { "name": "ダンベルロウ", "sets": 3, "reps": 10, "weight_kg": 18, "notes": null },
+          { "name": "ダンベルショルダープレス", "sets": 2, "reps": 10, "weight_kg": 12, "notes": null }
+        ],
+        "B": [
+          { "name": "腹筋ローラー（膝コロ）", "sets": 3, "reps": 10, "weight_kg": null, "notes": "立ちコロ移行可" },
+          { "name": "ダンベルスクワット", "sets": 3, "reps": 12, "weight_kg": 24, "notes": null },
+          { "name": "ダンベルルーマニアンDL", "sets": 2, "reps": 10, "weight_kg": 20, "notes": null }
+        ]
+      },
+      "minimum": [
+        { "name": "ダンベルカール", "sets": 1, "reps": 5, "weight_kg": 7, "notes": "左右各" }
+      ]
+    }
+  }
+}
