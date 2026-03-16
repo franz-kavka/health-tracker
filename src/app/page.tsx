@@ -7,6 +7,7 @@ import HeatmapCalendar from "@/components/HeatmapCalendar";
 import TodayMenu from "@/components/TodayMenu";
 import CheckinForm from "@/components/CheckinForm";
 import PhaseIndicator from "@/components/PhaseIndicator";
+import CravingInterceptor from "@/components/CravingInterceptor";
 
 interface StatusData {
   streak: number;
@@ -44,6 +45,7 @@ export default function Home() {
     streak: number;
     message: string;
   } | null>(null);
+  const [showCraving, setShowCraving] = useState(false);
 
   const fetchStatus = useCallback(async () => {
     const res = await fetch("/api/status");
@@ -69,7 +71,23 @@ export default function Home() {
   }
 
   return (
+    <>
+      {showCraving && (
+        <CravingInterceptor
+          streak={status.streak}
+          onClose={() => setShowCraving(false)}
+        />
+      )}
     <main className="min-h-screen max-w-5xl mx-auto px-4 py-8">
+      {/* Craving SOS Button - always visible */}
+      <button
+        onClick={() => setShowCraving(true)}
+        className="fixed bottom-6 right-6 z-40 bg-red-600 hover:bg-red-700 text-white rounded-full w-16 h-16 shadow-lg flex items-center justify-center text-2xl transition-transform hover:scale-110 active:scale-95"
+        title="セブン行きたい..."
+      >
+        SOS
+      </button>
+
       <div className="mb-8">
         <StreakBanner
           streak={status.streak}
@@ -121,5 +139,6 @@ export default function Home() {
         phaseReadiness={status.phaseReadiness}
       />
     </main>
+    </>
   );
 }
